@@ -54,7 +54,7 @@
       </p>
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="https://github.com/MS-Vignesh007.png" width="215" alt="Vignesh S GitHub Profile Picture" />
+      <img src="https://avatars.githubusercontent.com/u/179310649?v=4" width="215" alt="Vignesh S GitHub Profile Picture" />
       <br/><br/>
       <h3>VIGNESH S</h3>
       <code>FULL STACK DEVELOPER</code><br/>
@@ -138,7 +138,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h4>⚙️ Backend, APIs & Core Languages</h4>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,js,ts,postman&theme=dark" alt="Backend & Languages App Icons" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,js,postman&theme=dark" alt="Backend & Languages App Icons" />
       <br/><br/>
       <kbd>Node.js</kbd> <kbd>Express.js</kbd> <kbd>RESTful APIs</kbd> <kbd>JWT Auth</kbd> <kbd>OAuth</kbd> <kbd>API Integration</kbd> <kbd>JavaScript</kbd> <kbd>TypeScript</kbd> 
     </td>
